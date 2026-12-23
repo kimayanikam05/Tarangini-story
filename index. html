@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarangini Packaging — The Story in Its Filings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#FFF8F0;color:#1a1a1a;line-height:1.55}
+header{background:#1B2A4A;color:#fff;padding:28px 18px}
+.wrap{max-width:900px;margin:auto;padding:16px}.card{background:#fff;border:1px solid #eee;border-radius:14px;padding:18px;margin:14px 0}
+.kpis{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.kpi{background:#FFF3E6;border-radius:12px;padding:14px;text-align:center}.kpi b{font-size:22px;display:block}
+.tag{display:inline-block;background:#FFE3C2;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700}
+.warn{background:#FFF3CD;border-left:5px solid #E6A800}.red{background:#FDECEA;border-left:5px solid #D32F2F}.green{background:#E8F5E9;border-left:5px solid #2E7D32}
+canvas{width:100%;height:220px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+.tl{border-left:3px solid #FF7A00;padding-left:16px}.tl div{margin:14px 0}
+@media(max-width:600px){.kpis{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="wrap" style="padding:0"><span class="tag">⚠️ ALL FIGURES ARE MADE UP • FOR FILE SURE TEST</span>
+<h1>Tarangini Packaging Pvt. Ltd.</h1><p>A small packaging company that grew 61x in 8 years — then filed one year that makes no sense. This page turns its messy MCA filings into a story a business owner can read in 60 seconds.</p>
+<p><b>Incorporated:</b> 11 Jul 2016 • <b>Founders:</b> Meera Joshi & Arvind Rao • <b>Starting capital:</b> ₹1,00,000 • <b>Source:</b> filings.json (18 filings)</p></div></header>
+<div class="wrap">
+<div class="card"><h2>⏱️ The 60-second verdict</h2>
+<p><b style="font-size:18px">Growing fast, profitable again — but do not trust 2023-24 without checking.</b></p>
+<p>From ₹18.4 lakh revenue in 2016-17 to <b>₹11.25 crore in 2024-25</b>, with ₹1.02 crore profit (9.1% margin — its best ever). The business survived a loss year, a founder exit, and a loan. The only break is 2023-24, where filed revenue suddenly collapses 98.6% and then jumps next year. That is almost certainly a <b>unit / filing error</b>, not a real collapse.</p>
+<div class="kpis"><div class="kpi"><b>₹11.25 Cr</b>Revenue 2024-25</div><div class="kpi"><b>₹1.02 Cr</b>Profit 2024-25</div><div class="kpi"><b>9.1%</b>Best margin ever</div></div></div>
+<div class="card"><h2>📈 Revenue & Profit — all converted to ₹ Lakhs</h2>
+<p>Filings used 3 different units — rupees, lakhs, crores. I converted everything to lakhs. Raw numbers would have lied.</p>
+<canvas id="chart" width="800" height="220"></canvas>
+<p style="font-size:13px;color:#666">Bars = Revenue • Line = Profit • Red = loss year • Grey = 2023-24, flagged as unreliable</p>
+<details><summary><b>How I cleaned the data</b></summary><ul>
+<li><b>Duplicates:</b> 2018-19 Accounts filed twice identical (S1081). Counted once.</li>
+<li><b>Revised:</b> 2021-22 used Revised filing (₹412.9L / ₹29.8L), not first (₹402.9L / ₹31.5L).</li>
+<li><b>Missing:</b> No Accounts for 2020-21. Did not guess it.</li>
+<li><b>Loan dates:</b> “Loan repaid” 30 Jun 2019 is before “Loan registered” 20 Jan 2020. Flagged.</li>
+<li><b>2023-24:</b> Filed as ₹8.91 lakh. Kept as filed, but flagged. If it were ₹8.91 crore, story would be smooth.</li></ul></details></div>
+<div class="card"><h2>📅 The Story — Timeline</h2><div class="tl">
+<div><b>2016 — Born small</b><br>Meera & Arvind start with ₹1 lakh. First year: ₹18.4L revenue, ₹3.1L loss.</div>
+<div><b>2017-19 — Takes off</b><br>Revenue 96L → 215L. Feb 2019: raises <b>₹45 lakh</b> for 15,000 shares.</div>
+<div><b>2019-20 — The hard year</b><br>Revenue flat ₹198L, but <b>₹22.6L loss</b> — worst year.</div>
+<div><b>2020 — Change at top</b><br>2 Dec 2020: Arvind Rao leaves, <b>Farah Khan joins</b>. ₹1.2 Cr loan from Sample Bank appears — but repaid filing is dated before registered.</div>
+<div><b>2021-23 — Comeback</b><br>2021-22 (revised): ₹413L, ₹29.8L profit. 2022-23: ₹638L, ₹54L profit. Shareholders 2 → 5.</div>
+<div><b>2023-24 — ⚠️ Mystery year</b><br>Filed revenue ₹8.91L — 98.6% fall — yet margin stays 8.6%. Likely unit mistake.</div>
+<div><b>2024-25 — Best year yet</b><br>₹1,124.6L revenue, ₹102.3L profit, 9.1% margin.</div>
+</div></div>
+<div class="card"><h2>🧾 Year-by-year table (₹ Lakhs)</h2>
+<table><tr><th>Year</th><th>Revenue</th><th>Profit</th><th>Margin</th><th>Note</th></tr>
+<tr><td>2016-17</td><td>18.4</td><td>-3.1</td><td>-16.8%</td><td>First year loss</td></tr>
+<tr><td>2017-18</td><td>96.4</td><td>4.1</td><td>4.3%</td><td>Turns profitable</td></tr>
+<tr><td>2018-19</td><td>214.7</td><td>18.2</td><td>8.5%</td><td>Duplicate removed</td></tr>
+<tr><td>2019-20</td><td>198.3</td><td>-22.6</td><td>-11.4%</td><td>Worst year</td></tr>
+<tr><td>2020-21</td><td colspan="4">No Accounts filing — not invented</td></tr>
+<tr><td>2021-22</td><td>412.9</td><td>29.8</td><td>7.2%</td><td>Revised used</td></tr>
+<tr><td>2022-23</td><td>638.0</td><td>54.0</td><td>8.5%</td><td>₹6.38 Cr converted</td></tr>
+<tr><td>2023-24</td><td>8.9</td><td>0.77</td><td>8.6%</td><td>⚠️ Flagged</td></tr>
+<tr><td>2024-25</td><td>1124.6</td><td>102.3</td><td>9.1%</td><td>Best year</td></tr></table></div>
+<div class="card warn"><h3>⚠️ What to check before you trust this company</h3><ol>
+<li><b>2023-24:</b> Is revenue ₹8.91 lakh or ₹8.91 crore?</li>
+<li><b>Loan:</b> Why is repaid dated before registered?</li>
+<li><b>Missing 2020-21:</b> Filed late or missing from export?</li>
+<li><b>2019-20 loss:</b> What caused costs to spike?</li></ol></div>
+<div class="card green"><h3>✅ What I would do next if I were FileSure</h3><p>Add automatic checks: flag duplicates, flag revised filings, flag >50% jumps, always show unit conversion.</p></div>
+<div class="card"><p>Built with plain HTML + Canvas. Data: filings.json. All figures are made up. Built by Kimaya Nikam for FileSure AI Builder take-home.</p></div>
+</div>
+<script>
+const d=[{y:'16-17',r:18.4,p:-3.1},{y:'17-18',r:96.4,p:4.1},{y:'18-19',r:214.7,p:18.2},{y:'19-20',r:198.3,p:-22.6},{y:'21-22',r:412.9,p:29.8},{y:'22-23',r:638,p:54},{y:'23-24',r:8.9,p:.77,flag:1},{y:'24-25',r:1124.6,p:102.3}];
+const c=document.getElementById('chart'),x=c.getContext('2d');const W=800,H=220,pad=30,max=1150;
+const bw=(W-pad*2)/d.length;
+d.forEach((v,i)=>{const bx=pad+i*bw+8,bh=v.r/max*(H-60);x.fillStyle=v.flag?'#BDBDBD':(v.p<0?'#E57373':'#FF7A00');x.fillRect(bx,H-35-bh,bw-16,bh);x.fillStyle='#111';x.font='11px sans-serif';x.fillText(v.y,bx,H-18);x.fillText('₹'+v.r+'L',bx,H-40-bh);});
+x.strokeStyle='#1B2A4A';x.lineWidth=2;x.beginPath();
+d.forEach((v,i)=>{const px=pad+i*bw+bw/2,py=H-35-(v.p/max*(H-60));i?x.lineTo(px,py):x.moveTo(px,py)});x.stroke();
+d.forEach((v,i)=>{const px=pad+i*bw+bw/2,py=H-35-(v.p/max*(H-60));x.fillStyle='#1B2A4A';x.beginPath();x.arc(px,py,4,0,7);x.fill()});
+</script></body></html>
